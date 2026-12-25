@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Anwar Mohamud
 
-<!--
-**roozka10/roozka10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught builder. I make apps, websites, and AI tools.
 
-Here are some ideas to get you started:
+I spent my childhood online and learned by working out why things broke. No degree.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- **Coding:** making computers do what I want
+- **Building:** apps, websites, and tools
+- **Debugging:** finding out why something is broken
+- **AI:** building with AI tools
+- **Jarvis:** a computer you can talk to, which I'm building
+
+## Currently
+
+**[Text with Karen](https://www.textwithkaren.com/)**: a Mac app that lets you text Karen a homework assignment and get back a filled-in PDF. It also works with essays in Google Docs.
+
+## Projects
+
+- **[Before You Sign](https://www.beforeyousign.lol/)**: AI that reads the contract, because nobody actually reads before clicking "I agree."
+- **[A talking Yeti](https://ai-mascot-on-websites.vercel.app/)**: an AI with a voice and a character that any website can embed.
+- **[Indie Shark Tank](https://indiesharktank.vercel.app/)**: pitch your startup and get roasted by AI sharks modeled on real indie hackers.
+
+## Elsewhere
+
+- Website: [anwarmohamud.com](https://www.anwarmohamud.com/)
+- Instagram: [@roozka10](https://www.instagram.com/roozka10/)
+- LinkedIn: [Anwar Mohamud](https://www.linkedin.com/in/anwar-mohamud-b0b365338/)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
