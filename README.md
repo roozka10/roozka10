@@ -14,7 +14,7 @@ I spent my childhood online and learned by working out why things broke. No degr
 
 ## Currently
 
-**[Text with Karen](https://www.textwithkaren.com/)**: a Mac app that lets you text Karen a homework assignment and get back a filled-in PDF. It also works with essays in Google Docs.
+**[Text with Karen](https://www.homeworkghost.com/)**: a Mac app that lets you text Karen a homework assignment and get back a filled-in PDF. It also works with essays in Google Docs.
 
 ## Projects
 
